@@ -1,5 +1,15 @@
 # CathedrAll
 
+> **In English.** Monorepo for a church in João Pessoa, Brazil (Igreja Bíblica Semear — Cristo
+> Redentor), built by a volunteer team. It holds two products that share only a visual identity
+> and an events data source: a static institutional site (**Astro**, fed by a **Directus** CMS)
+> and **CathedrAll**, a church management system — a **.NET modular monolith** API on
+> **PostgreSQL**, a **React + Vite** admin SPA and a TypeScript client generated from the API's
+> OpenAPI. Architectural decisions are recorded as ADRs in [`docs/adr/`](docs/adr/). Code is
+> written in English; business vocabulary, UI text and the documentation are in Portuguese, since
+> the team and the users are Brazilian ([ADR-0013](docs/adr/0013-ingles-como-idioma-de-codigo-portugues-no-dominio.md)).
+> Status: under construction, not yet deployed. Licence: AGPL-3.0.
+
 Monorepo da Igreja Bíblica Semear — Cristo Redentor.
 
 Contém dois produtos distintos que compartilham identidade visual e uma fonte de dados
